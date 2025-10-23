@@ -1,0 +1,92 @@
+[
+  {
+    "ContainingType": "CleaningService.Presentation.Controllers.CleaningBookingController",
+    "Method": "GetAll",
+    "RelativePath": "api/CleaningBooking",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleaningService.Presentation.Controllers.CleaningBookingController",
+    "Method": "Create",
+    "RelativePath": "api/CleaningBooking",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createDto",
+        "Type": "CleaningService.Shared.DTOs.CreateCleaningBookingDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleaningService.Presentation.Controllers.CleaningBookingController",
+    "Method": "GetById",
+    "RelativePath": "api/CleaningBooking/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleaningService.Presentation.Controllers.CleaningBookingController",
+    "Method": "Delete",
+    "RelativePath": "api/CleaningBooking/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleaningService.Presentation.Controllers.CleaningBookingController",
+    "Method": "Cancel",
+    "RelativePath": "api/CleaningBooking/cancel/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleaningService.Presentation.Controllers.CleaningBookingController",
+    "Method": "GetByUserId",
+    "RelativePath": "api/CleaningBooking/user/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
